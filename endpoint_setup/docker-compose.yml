@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  fuseki-chebi:
+    image: stain/jena-fuseki:latest
+    container_name: fuseki-chebi
+    restart: unless-stopped
+    environment:
+      - FUSEKI_ARGS=--config=/fuseki/config.ttl
+      - ADMIN_USER=admin
+      - ADMIN_PASSWORD=12345Data!
+    ports:
+      - "3040:3030"
+    volumes:
+      - ./config.ttl:/fuseki/config.ttl:ro
+      - ./data:/fuseki/databases

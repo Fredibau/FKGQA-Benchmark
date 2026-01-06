@@ -1,0 +1,202 @@
+{
+  "by_model_variant": {
+    "gpt_5_2_2025_12_11_no_voids": {
+      "total_runs": 921,
+      "successful_runs": {
+        "count": 388,
+        "all_consulted_count": 352,
+        "all_consulted_rate_pct": 90.72,
+        "trivial_count": 350,
+        "trivial_rate_pct": 90.21,
+        "avg_potentially_needed": 5.94,
+        "avg_consulted": 6.59,
+        "avg_missing": 0.56
+      },
+      "unsuccessful_runs": {
+        "count": 533,
+        "all_consulted_count": 331,
+        "all_consulted_rate_pct": 62.1,
+        "trivial_count": 328,
+        "trivial_rate_pct": 61.54,
+        "avg_potentially_needed": 6.44,
+        "avg_consulted": 5.62,
+        "avg_missing": 2.04
+      },
+      "all_runs": {
+        "count": 921,
+        "all_consulted_count": 683,
+        "all_consulted_rate_pct": 74.16,
+        "trivial_count": 678,
+        "trivial_rate_pct": 73.62,
+        "avg_potentially_needed": 6.23,
+        "avg_consulted": 6.03,
+        "avg_missing": 1.41
+      }
+    },
+    "gpt_5_2_2025_12_11_with_high_level": {
+      "total_runs": 920,
+      "successful_runs": {
+        "count": 418,
+        "all_consulted_count": 108,
+        "all_consulted_rate_pct": 25.84,
+        "trivial_count": 46,
+        "trivial_rate_pct": 11.0,
+        "avg_potentially_needed": 5.94,
+        "avg_consulted": 2.96,
+        "avg_missing": 3.31
+      },
+      "unsuccessful_runs": {
+        "count": 502,
+        "all_consulted_count": 49,
+        "all_consulted_rate_pct": 9.76,
+        "trivial_count": 15,
+        "trivial_rate_pct": 2.99,
+        "avg_potentially_needed": 6.47,
+        "avg_consulted": 2.36,
+        "avg_missing": 4.46
+      },
+      "all_runs": {
+        "count": 920,
+        "all_consulted_count": 157,
+        "all_consulted_rate_pct": 17.07,
+        "trivial_count": 61,
+        "trivial_rate_pct": 6.63,
+        "avg_potentially_needed": 6.23,
+        "avg_consulted": 2.63,
+        "avg_missing": 3.94
+      }
+    },
+    "gpt_5_2_2025_12_11_with_void_tool": {
+      "total_runs": 964,
+      "successful_runs": {
+        "count": 419,
+        "all_consulted_count": 384,
+        "all_consulted_rate_pct": 91.65,
+        "trivial_count": 384,
+        "trivial_rate_pct": 91.65,
+        "avg_potentially_needed": 5.78,
+        "avg_consulted": 6.64,
+        "avg_missing": 0.45
+      },
+      "unsuccessful_runs": {
+        "count": 545,
+        "all_consulted_count": 374,
+        "all_consulted_rate_pct": 68.62,
+        "trivial_count": 373,
+        "trivial_rate_pct": 68.44,
+        "avg_potentially_needed": 6.49,
+        "avg_consulted": 6.16,
+        "avg_missing": 1.65
+      },
+      "all_runs": {
+        "count": 964,
+        "all_consulted_count": 758,
+        "all_consulted_rate_pct": 78.63,
+        "trivial_count": 757,
+        "trivial_rate_pct": 78.53,
+        "avg_potentially_needed": 6.18,
+        "avg_consulted": 6.37,
+        "avg_missing": 1.13
+      }
+    },
+    "qwen3_8b_no_voids": {
+      "total_runs": 972,
+      "successful_runs": {
+        "count": 127,
+        "all_consulted_count": 87,
+        "all_consulted_rate_pct": 68.5,
+        "trivial_count": 87,
+        "trivial_rate_pct": 68.5,
+        "avg_potentially_needed": 5.5,
+        "avg_consulted": 5.35,
+        "avg_missing": 1.52
+      },
+      "unsuccessful_runs": {
+        "count": 845,
+        "all_consulted_count": 639,
+        "all_consulted_rate_pct": 75.62,
+        "trivial_count": 639,
+        "trivial_rate_pct": 75.62,
+        "avg_potentially_needed": 6.63,
+        "avg_consulted": 6.56,
+        "avg_missing": 1.48
+      },
+      "all_runs": {
+        "count": 972,
+        "all_consulted_count": 726,
+        "all_consulted_rate_pct": 74.69,
+        "trivial_count": 726,
+        "trivial_rate_pct": 74.69,
+        "avg_potentially_needed": 6.48,
+        "avg_consulted": 6.4,
+        "avg_missing": 1.49
+      }
+    },
+    "qwen3_8b_with_high_level": {
+      "total_runs": 972,
+      "successful_runs": {
+        "count": 128,
+        "all_consulted_count": 74,
+        "all_consulted_rate_pct": 57.81,
+        "trivial_count": 65,
+        "trivial_rate_pct": 50.78,
+        "avg_potentially_needed": 5.48,
+        "avg_consulted": 4.8,
+        "avg_missing": 1.57
+      },
+      "unsuccessful_runs": {
+        "count": 844,
+        "all_consulted_count": 291,
+        "all_consulted_rate_pct": 34.48,
+        "trivial_count": 209,
+        "trivial_rate_pct": 24.76,
+        "avg_potentially_needed": 6.63,
+        "avg_consulted": 4.0,
+        "avg_missing": 3.32
+      },
+      "all_runs": {
+        "count": 972,
+        "all_consulted_count": 365,
+        "all_consulted_rate_pct": 37.55,
+        "trivial_count": 274,
+        "trivial_rate_pct": 28.19,
+        "avg_potentially_needed": 6.48,
+        "avg_consulted": 4.11,
+        "avg_missing": 3.09
+      }
+    },
+    "qwen3_8b_with_void_tool": {
+      "total_runs": 1017,
+      "successful_runs": {
+        "count": 140,
+        "all_consulted_count": 138,
+        "all_consulted_rate_pct": 98.57,
+        "trivial_count": 138,
+        "trivial_rate_pct": 98.57,
+        "avg_potentially_needed": 5.24,
+        "avg_consulted": 6.52,
+        "avg_missing": 0.08
+      },
+      "unsuccessful_runs": {
+        "count": 877,
+        "all_consulted_count": 859,
+        "all_consulted_rate_pct": 97.95,
+        "trivial_count": 859,
+        "trivial_rate_pct": 97.95,
+        "avg_potentially_needed": 6.62,
+        "avg_consulted": 8.08,
+        "avg_missing": 0.1
+      },
+      "all_runs": {
+        "count": 1017,
+        "all_consulted_count": 997,
+        "all_consulted_rate_pct": 98.03,
+        "trivial_count": 997,
+        "trivial_rate_pct": 98.03,
+        "avg_potentially_needed": 6.43,
+        "avg_consulted": 7.86,
+        "avg_missing": 0.1
+      }
+    }
+  }
+}

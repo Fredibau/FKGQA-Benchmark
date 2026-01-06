@@ -1,0 +1,296 @@
+{
+  "total_runs": 5814,
+  "variants": [
+    "no_voids",
+    "with_high_level",
+    "with_void_tool"
+  ],
+  "by_variant": {
+    "with_high_level": {
+      "runs": 1894,
+      "duration_ms": {
+        "count": 1894,
+        "avg": -199788.48725818374,
+        "median": 19941.38600000224,
+        "min": -86393929.218,
+        "max": 541036.7189999999
+      },
+      "prompt_tokens": {
+        "count": 1039,
+        "avg": 17452.668912415786,
+        "median": 13018,
+        "min": 1309,
+        "max": 271064
+      },
+      "completion_tokens": {
+        "count": 1039,
+        "avg": 988.599615014437,
+        "median": 804,
+        "min": 118,
+        "max": 18549
+      },
+      "total_tokens": {
+        "count": 1039,
+        "avg": 18441.26852743022,
+        "median": 13971,
+        "min": 1657,
+        "max": 289613
+      },
+      "llm_calls": {
+        "count": 1894,
+        "avg": 6.036430834213305,
+        "median": 6.0,
+        "min": 1,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 1894,
+        "avg": 6.368004223864836,
+        "median": 7.0,
+        "min": 0,
+        "max": 20
+      },
+      "missing_tokens_runs": 855,
+      "missing_duration_runs": 0
+    },
+    "no_voids": {
+      "runs": 1922,
+      "duration_ms": {
+        "count": 1922,
+        "avg": -233369.9189531738,
+        "median": 23969.53649999341,
+        "min": -86374307.66000001,
+        "max": 449589.724
+      },
+      "prompt_tokens": {
+        "count": 924,
+        "avg": 18901.834415584417,
+        "median": 11097.5,
+        "min": 825,
+        "max": 169942
+      },
+      "completion_tokens": {
+        "count": 924,
+        "avg": 1321.7965367965369,
+        "median": 1130.0,
+        "min": 162,
+        "max": 9731
+      },
+      "total_tokens": {
+        "count": 924,
+        "avg": 20223.630952380954,
+        "median": 12203.0,
+        "min": 1075,
+        "max": 172614
+      },
+      "llm_calls": {
+        "count": 1922,
+        "avg": 6.1873048907388135,
+        "median": 7.0,
+        "min": 0,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 1922,
+        "avg": 8.028095733610822,
+        "median": 10.0,
+        "min": 0,
+        "max": 35
+      },
+      "missing_tokens_runs": 998,
+      "missing_duration_runs": 0
+    },
+    "with_void_tool": {
+      "runs": 1998,
+      "duration_ms": {
+        "count": 1998,
+        "avg": -182765.62659709688,
+        "median": 25011.88650000404,
+        "min": -86373005.11299999,
+        "max": 657377.319
+      },
+      "prompt_tokens": {
+        "count": 931,
+        "avg": 23191.073039742212,
+        "median": 18224,
+        "min": 2467,
+        "max": 305914
+      },
+      "completion_tokens": {
+        "count": 931,
+        "avg": 1523.59291084855,
+        "median": 1285,
+        "min": 250,
+        "max": 29385
+      },
+      "total_tokens": {
+        "count": 931,
+        "avg": 24714.665950590763,
+        "median": 19557,
+        "min": 2883,
+        "max": 335299
+      },
+      "llm_calls": {
+        "count": 1998,
+        "avg": 6.822822822822823,
+        "median": 8.0,
+        "min": 1,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 1998,
+        "avg": 8.191691691691691,
+        "median": 10.0,
+        "min": 0,
+        "max": 28
+      },
+      "missing_tokens_runs": 1067,
+      "missing_duration_runs": 0
+    }
+  },
+  "by_model": {
+    "qwen3_8b": {
+      "runs": 2961,
+      "duration_ms": {
+        "count": 2961,
+        "avg": -420203.415664978,
+        "median": 34362.08499999975,
+        "min": -86393929.218,
+        "max": 657377.319
+      },
+      "prompt_tokens": {
+        "count": 1142,
+        "avg": 10411.759194395798,
+        "median": 4694.5,
+        "min": 1309,
+        "max": 305914
+      },
+      "completion_tokens": {
+        "count": 1142,
+        "avg": 1249.4500875656743,
+        "median": 915.5,
+        "min": 118,
+        "max": 29385
+      },
+      "total_tokens": {
+        "count": 1142,
+        "avg": 11661.209281961472,
+        "median": 5656.5,
+        "min": 1657,
+        "max": 335299
+      },
+      "llm_calls": {
+        "count": 2961,
+        "avg": 7.223235393448159,
+        "median": 10,
+        "min": 1,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 2961,
+        "avg": 7.1097602161431945,
+        "median": 10,
+        "min": 0,
+        "max": 10
+      },
+      "missing_tokens_runs": 1819,
+      "missing_duration_runs": 0
+    },
+    "gpt_5_2_2025_12_11": {
+      "runs": 2805,
+      "duration_ms": {
+        "count": 2805,
+        "avg": 18392.039927985814,
+        "median": 17497.707999995328,
+        "min": 2259.748999999829,
+        "max": 210499.57799999992
+      },
+      "prompt_tokens": {
+        "count": 1723,
+        "avg": 25940.345908299478,
+        "median": 20471,
+        "min": 2146,
+        "max": 169942
+      },
+      "completion_tokens": {
+        "count": 1723,
+        "avg": 1287.868253047011,
+        "median": 1151,
+        "min": 154,
+        "max": 9731
+      },
+      "total_tokens": {
+        "count": 1723,
+        "avg": 27228.21416134649,
+        "median": 21732,
+        "min": 2457,
+        "max": 172614
+      },
+      "llm_calls": {
+        "count": 2805,
+        "avg": 5.488057040998218,
+        "median": 5,
+        "min": 1,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 2805,
+        "avg": 8.098752228163994,
+        "median": 9,
+        "min": 0,
+        "max": 35
+      },
+      "missing_tokens_runs": 1082,
+      "missing_duration_runs": 0
+    },
+    "trash": {
+      "runs": 48,
+      "duration_ms": {
+        "count": 48,
+        "avg": 11052.932291666053,
+        "median": 7651.414499996463,
+        "min": 1487.7329999981157,
+        "max": 51734.550000001036
+      },
+      "prompt_tokens": {
+        "count": 29,
+        "avg": 20829.724137931036,
+        "median": 17145,
+        "min": 825,
+        "max": 79960
+      },
+      "completion_tokens": {
+        "count": 29,
+        "avg": 727.2758620689655,
+        "median": 564,
+        "min": 162,
+        "max": 2480
+      },
+      "total_tokens": {
+        "count": 29,
+        "avg": 21557,
+        "median": 17532,
+        "min": 1075,
+        "max": 81315
+      },
+      "llm_calls": {
+        "count": 48,
+        "avg": 3.6458333333333335,
+        "median": 3.0,
+        "min": 0,
+        "max": 10
+      },
+      "tool_calls": {
+        "count": 48,
+        "avg": 1.8541666666666667,
+        "median": 0.0,
+        "min": 0,
+        "max": 16
+      },
+      "missing_tokens_runs": 19,
+      "missing_duration_runs": 0
+    }
+  },
+  "missing_tokens_runs": 2920,
+  "missing_duration_runs": 0
+}

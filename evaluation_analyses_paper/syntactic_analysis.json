@@ -1,0 +1,195 @@
+{
+  "runs_analyzed": 5766,
+  "by_model_variant": {
+    "gpt_5_2_2025_12_11_no_voids": {
+      "total_queries": 8256,
+      "valid_queries": 11,
+      "invalid_queries": 8245,
+      "validity_rate_pct": 0.13,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 8221,
+        "malformed_service": 23,
+        "unmatched_braces": 1
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?p WHERE {\n  SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?s ?p ?...",
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?p WHERE {\n  SERVICE <http://localhost:3101/battle_death-shard1/sparql> { ?s ?p ?...",
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?p WHERE {\n  SERVICE <http://localhost:3102/battle_death-shard2/sparql> { ?s ?p ?..."
+        ],
+        "malformed_service": [
+          "PREFIX museum: <http://valuenet/ontop/museum#>\nSELECT ?endpoint (COUNT(?m) AS ?cnt) (MIN(?y) AS ?minY) (MAX(?y) AS ?maxY) WHERE {\n  VALUES (?endpoint ...",
+          "PREFIX hs: <http://valuenet/ontop/highschooler#>\nSELECT DISTINCT ?endpoint ?id WHERE {\n  VALUES ?endpoint {\n    <http://localhost:3110/network_1-shard...",
+          "PREFIX hs: <http://valuenet/ontop/highschooler#>\nSELECT DISTINCT ?endpoint ?name WHERE {\n  VALUES ?endpoint {\n    <http://localhost:3110/network_1-sha..."
+        ],
+        "unmatched_braces": [
+          "PREFIX tpl: <http://valuenet/ontop/templates#>\nSELECT ?version ?templateTypeCode\nWHERE {\n  { SELECT ?version ?templateTypeCode WHERE {\n      SERVICE <..."
+        ]
+      }
+    },
+    "gpt_5_2_2025_12_11_with_high_level": {
+      "total_queries": 4615,
+      "valid_queries": 17,
+      "invalid_queries": 4598,
+      "validity_rate_pct": 0.37,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 4582,
+        "missing_where": 8,
+        "malformed_service": 5,
+        "unmatched_parens": 3
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT * WHERE {\n  SERVICE <http://localhost:3105/battle_death-shard5/sparql> {\n    ?s ?p ?o .\n  ...",
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT * WHERE {\n  SERVICE <http://localhost:3104/battle_death-shard4/sparql> {\n    ?s ?p ?o .\n  ...",
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX : <http://valuenet/ontop/>\nSELECT ?ship ?name WHERE {\n  SERVICE <http://localhost:3105/bat..."
+        ],
+        "missing_where": [
+          "PREFIX emp: <http://valuenet/ontop/employee#>\nSELECT (COUNT(DISTINCT ?e) AS ?n) {\n  SERVICE <http://localhost:3111/employee_hire_evaluation-shard1/spa...",
+          "PREFIX ev: <http://valuenet/ontop/evaluation#>\nSELECT (COUNT(DISTINCT ?eid) AS ?n) {\n  SERVICE <http://localhost:3110/employee_hire_evaluation-shard0/...",
+          "PREFIX emp: <http://valuenet/ontop/employee#>\nSELECT (COUNT(DISTINCT ?e) AS ?n) {\n  SERVICE <http://localhost:3112/employee_hire_evaluation-shard2/spa..."
+        ],
+        "malformed_service": [
+          "PREFIX shop: <http://valuenet/ontop/shop#>\nSELECT ?endpoint ?cnt WHERE {\n  VALUES ?endpoint {\n    <http://localhost:3112/employee_hire_evaluation-shar...",
+          "PREFIX co: <http://valuenet/ontop/countries#>\nSELECT ?endpoint ?countryid ?countryname\nWHERE {\n  VALUES ?endpoint {\n    <http://localhost:3300/car_1-s...",
+          "SELECT ?endpoint ?country WHERE {\n  VALUES (?endpoint ?svc) {\n    (\"shard2\" <http://localhost:3112/student_transcripts_tracking-shard2/sparql>)\n    (\"..."
+        ],
+        "unmatched_parens": [
+          "PREFIX cartoon: <http://valuenet/ontop/cartoon#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?cartoon ?title ?airDate ?productionCode ?chan...",
+          "PREFIX cart: <http://valuenet/ontop/cartoon#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?cartoon ?title ?prod ?channel ?date ?parsed WHER...",
+          "PREFIX cart: <http://valuenet/ontop/cartoon#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?cartoon ?title ?prod ?channel ?date (xsd:date(CO..."
+        ]
+      }
+    },
+    "gpt_5_2_2025_12_11_with_void_tool": {
+      "total_queries": 7546,
+      "valid_queries": 10,
+      "invalid_queries": 7536,
+      "validity_rate_pct": 0.13,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 7516,
+        "malformed_service": 20
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX dbo:  <http://dbpedia.org/ontology/>\nPREFIX dbp:  <http://dbpedia.org/property/>\nSELECT DI...",
+          "SELECT * WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?s ?p ?o } } LIMIT 1",
+          "SELECT (COUNT(*) AS ?triples) WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?s ?p ?o } }"
+        ],
+        "malformed_service": [
+          "PREFIX hs: <http://valuenet/ontop/highschooler#>\nSELECT ?endpoint (COUNT(?s) AS ?kyles)\nWHERE {\n  VALUES ?endpoint {\n    <http://localhost:3110/networ...",
+          "PREFIX hs: <http://valuenet/ontop/highschooler#>\nSELECT ?endpoint ?name (COUNT(*) AS ?c)\nWHERE {\n  VALUES ?endpoint {\n    <http://localhost:3110/netwo...",
+          "PREFIX hs: <http://valuenet/ontop/highschooler#>\nSELECT ?endpoint (COUNT(?s) AS ?hsCount)\nWHERE {\n  VALUES ?endpoint {\n    <http://localhost:3110/netw..."
+        ]
+      }
+    },
+    "qwen3_8b_no_voids": {
+      "total_queries": 6110,
+      "valid_queries": 181,
+      "invalid_queries": 5929,
+      "validity_rate_pct": 2.96,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 5633,
+        "missing_where": 132,
+        "unmatched_braces": 143,
+        "missing_query_type": 21
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "SELECT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a battle ; name ?battleName ; date ?battle...",
+          "SELECT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a battle ; name ?battleName ; date ?battle...",
+          "SELECT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a battle ; name ?battleName ; date ?battle..."
+        ],
+        "missing_where": [
+          "SELECT COUNT(DISTINCT ?battle) { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a <http://example.org/Battle> . } SERVICE <http:...",
+          "SELECT COUNT(*) AS total_players { SERVICE <http://localhost:3100/poker_player-shard0/sparql> { ?s a <http://example.org/PokerPlayer> . } SERVICE <htt...",
+          "SELECT COUNT(*) AS total_players { SERVICE <http://localhost:3100/poker_player-shard0/sparql> { ?s a <http://example.org/PokerPlayer> . } SERVICE <htt..."
+        ],
+        "unmatched_braces": [
+          "SELECT DISTINCT ?countryCode WHERE { SERVICE <http://localhost:3110/world_1-shard0/sparql> { ?country rdf:type dbo:Country . ?country dbo:countryCode ...",
+          "SELECT DISTINCT ?countryCode WHERE { SERVICE <http://localhost:3110/world_1-shard0/sparql> { ?country rdf:type dbo:Country . ?country dbo:countryCode ...",
+          "SELECT DISTINCT ?countryCode WHERE { SERVICE <http://localhost:3110/world_1-shard0/sparql> { ?country rdf:type dbo:Country . ?country dbo:countryCode ..."
+        ],
+        "missing_query_type": [
+          "SERVICE <http://localhost:3400/flight_2-shard0/sparql> { ?airport a <http://schema.org/Airport> ; <http://schema.org/identifier> \"AKO\" . ?airport <htt...",
+          "SERVICE <http://localhost:3400/flight_2-shard0/sparql> { ?airport a <http://schema.org/Airport> ; <http://schema.org/identifier> \"AKO\" . ?airport <htt...",
+          "SERVICE <http://localhost:3400/flight_2-shard0/sparql> { ?airport a <http://schema.org/Airport> ; <http://schema.org/identifier> \"AKO\" . ?airport <htt..."
+        ]
+      }
+    },
+    "qwen3_8b_with_high_level": {
+      "total_queries": 6494,
+      "valid_queries": 54,
+      "invalid_queries": 6440,
+      "validity_rate_pct": 0.83,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 6319,
+        "unmatched_parens": 12,
+        "missing_query_type": 40,
+        "missing_where": 62,
+        "unmatched_braces": 7
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XML...",
+          "SELECT ?battleName ?date ?result WHERE { SERVICE <http://localhost:3106/battle_death-shard6/sparql> { ?battle a <http://example.org/Battle> ; <http://...",
+          "SELECT ?battleName ?date ?result WHERE { SERVICE <http://localhost:3103/battle_death-shard3/sparql> { ?battle a <http://example.org/Battle> ; <http://..."
+        ],
+        "unmatched_parens": [
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/...",
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/...",
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/..."
+        ],
+        "missing_query_type": [
+          "SERVICE <http://localhost:3115/network_1-shard5/sparql> { ?student a <http://example.org/Student> ; <http://example.org/grade> ?grade . }",
+          "SERVICE <http://localhost:3115/network_1-shard5/sparql> { ?student a <http://example.org/Student> ; <http://example.org/grade> ?grade . }",
+          "SERVICE <http://localhost:3115/network_1-shard5/sparql> { ?student a <http://example.org/Student> ; <http://example.org/grade> ?grade . }"
+        ],
+        "missing_where": [
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?student) AS ?totalSt...",
+          "SELECT COUNT(*) AS total_high_schoolers { SERVICE <http://localhost:3115/network_1-shard5/sparql> { ?student a <http://example.org/Student> . } }",
+          "SELECT COUNT(*) AS total_high_schoolers { SERVICE <http://localhost:3115/network_1-shard5/sparql> { ?student a <http://example.org/Student> . } }"
+        ],
+        "unmatched_braces": [
+          "SELECT ?name ?netWorth WHERE { SERVICE <http://localhost:3101/singer-shard1/sparql> { ?person a <http://schema.org/Person> ; <http://schema.org/name> ...",
+          "SELECT ?name ?netWorth WHERE { SERVICE <http://localhost:3101/singer-shard1/sparql> { ?person a <http://schema.org/Person> ; <http://schema.org/name> ...",
+          "SELECT ?name ?netWorth WHERE { SERVICE <http://localhost:3101/singer-shard1/sparql> { ?person a <http://schema.org/Person> ; <http://schema.org/name> ..."
+        ]
+      }
+    },
+    "qwen3_8b_with_void_tool": {
+      "total_queries": 5843,
+      "valid_queries": 85,
+      "invalid_queries": 5758,
+      "validity_rate_pct": 1.45,
+      "error_breakdown": {
+        "suspicious_triple_pattern": 5512,
+        "unmatched_braces": 95,
+        "missing_where": 121,
+        "malformed_service": 30
+      },
+      "example_errors": {
+        "suspicious_triple_pattern": [
+          "SELECT DISTINCT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3105/battle_death-shard5/sparql> { ?ship a <http://valuenet/ontop/ship> ; <h...",
+          "SELECT DISTINCT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3105/battle_death-shard5/sparql> { ?ship a <http://valuenet/ontop/ship> ; <h...",
+          "SELECT DISTINCT ?battleName ?battleDate WHERE { SERVICE <http://localhost:3105/battle_death-shard5/sparql> { ?ship a <http://valuenet/ontop/ship> ; <h..."
+        ],
+        "unmatched_braces": [
+          "SELECT ?note WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?event a <http://example.org/DeathEvent> ; <http://example.org/hasNo...",
+          "SELECT ?note WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?event a <http://example.org/DeathEvent> ; <http://example.org/hasNo...",
+          "SELECT ?note WHERE { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?event a <http://example.org/DeathEvent> ; <http://example.org/hasNo..."
+        ],
+        "missing_where": [
+          "SELECT (COUNT(DISTINCT ?battle) AS ?total_battles) { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a <http://valuenet/ontop/bat...",
+          "SELECT (COUNT(DISTINCT ?battle) AS ?total_battles) { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a <http://valuenet/ontop/bat...",
+          "SELECT (COUNT(DISTINCT ?battle) AS ?total_battles) { SERVICE <http://localhost:3100/battle_death-shard0/sparql> { ?battle a <http://valuenet/ontop/bat..."
+        ],
+        "malformed_service": [
+          "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/...",
+          "SELECT ?s WHERE { ?s a <http://www.w3.org/2002/03owls#Service> . } LIMIT 10",
+          "SELECT ?s WHERE { ?s a <http://www.w3.org/2002/03owls#Service> . } LIMIT 10"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "dataset": "flight_2",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "flight_2",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-flight_2-shard0",
+      "endpoint_url": "http://localhost:3110/flight_2-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 264,
+      "probe_error": null
+    },
+    {
+      "dataset": "flight_2",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-flight_2-shard1",
+      "endpoint_url": "http://localhost:3111/flight_2-shard1/sparql",
+      "running": true,
+      "triples": 1391,
+      "latency_ms": 380,
+      "probe_error": null
+    },
+    {
+      "dataset": "flight_2",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-flight_2-shard2",
+      "endpoint_url": "http://localhost:3112/flight_2-shard2/sparql",
+      "running": true,
+      "triples": 86,
+      "latency_ms": 280,
+      "probe_error": null
+    },
+    {
+      "dataset": "flight_2",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-flight_2-shard3",
+      "endpoint_url": "http://localhost:3113/flight_2-shard3/sparql",
+      "running": true,
+      "triples": 142,
+      "latency_ms": 295,
+      "probe_error": null
+    },
+    {
+      "dataset": "flight_2",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-flight_2-shard4",
+      "endpoint_url": "http://localhost:3114/flight_2-shard4/sparql",
+      "running": true,
+      "triples": 143,
+      "latency_ms": 270,
+      "probe_error": null
+    },
+    {
+      "dataset": "flight_2",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/flight_2/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-flight_2-shard5",
+      "endpoint_url": "http://localhost:3115/flight_2-shard5/sparql",
+      "running": true,
+      "triples": 8498,
+      "latency_ms": 435,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

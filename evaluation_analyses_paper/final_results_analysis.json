@@ -1,0 +1,136 @@
+{
+  "by_model_variant": {
+    "gpt_5_2_2025_12_11_no_voids": {
+      "total_runs": 921,
+      "matches_ground_truth": {
+        "count": 388,
+        "rate_pct": 42.13
+      },
+      "has_results": {
+        "count": 486,
+        "rate_pct": 52.77
+      },
+      "empty_results": {
+        "count": 435,
+        "rate_pct": 47.23
+      },
+      "result_row_counts": {
+        "count": 486,
+        "avg": 5.55,
+        "median": 1.0,
+        "min": 1,
+        "max": 630
+      }
+    },
+    "gpt_5_2_2025_12_11_with_high_level": {
+      "total_runs": 920,
+      "matches_ground_truth": {
+        "count": 418,
+        "rate_pct": 45.43
+      },
+      "has_results": {
+        "count": 582,
+        "rate_pct": 63.26
+      },
+      "empty_results": {
+        "count": 338,
+        "rate_pct": 36.74
+      },
+      "result_row_counts": {
+        "count": 582,
+        "avg": 5.73,
+        "median": 1.0,
+        "min": 1,
+        "max": 1035
+      }
+    },
+    "gpt_5_2_2025_12_11_with_void_tool": {
+      "total_runs": 964,
+      "matches_ground_truth": {
+        "count": 419,
+        "rate_pct": 43.46
+      },
+      "has_results": {
+        "count": 484,
+        "rate_pct": 50.21
+      },
+      "empty_results": {
+        "count": 480,
+        "rate_pct": 49.79
+      },
+      "result_row_counts": {
+        "count": 484,
+        "avg": 4.06,
+        "median": 1.0,
+        "min": 1,
+        "max": 345
+      }
+    },
+    "qwen3_8b_no_voids": {
+      "total_runs": 972,
+      "matches_ground_truth": {
+        "count": 127,
+        "rate_pct": 13.07
+      },
+      "has_results": {
+        "count": 103,
+        "rate_pct": 10.6
+      },
+      "empty_results": {
+        "count": 869,
+        "rate_pct": 89.4
+      },
+      "result_row_counts": {
+        "count": 103,
+        "avg": 1,
+        "median": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    "qwen3_8b_with_high_level": {
+      "total_runs": 972,
+      "matches_ground_truth": {
+        "count": 128,
+        "rate_pct": 13.17
+      },
+      "has_results": {
+        "count": 104,
+        "rate_pct": 10.7
+      },
+      "empty_results": {
+        "count": 868,
+        "rate_pct": 89.3
+      },
+      "result_row_counts": {
+        "count": 104,
+        "avg": 3.03,
+        "median": 1.0,
+        "min": 1,
+        "max": 156
+      }
+    },
+    "qwen3_8b_with_void_tool": {
+      "total_runs": 1017,
+      "matches_ground_truth": {
+        "count": 140,
+        "rate_pct": 13.77
+      },
+      "has_results": {
+        "count": 92,
+        "rate_pct": 9.05
+      },
+      "empty_results": {
+        "count": 925,
+        "rate_pct": 90.95
+      },
+      "result_row_counts": {
+        "count": 92,
+        "avg": 2.96,
+        "median": 1.0,
+        "min": 1,
+        "max": 84
+      }
+    }
+  }
+}

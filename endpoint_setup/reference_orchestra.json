@@ -1,0 +1,93 @@
+{
+  "dataset": "orchestra",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "orchestra",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-orchestra-shard0",
+      "endpoint_url": "http://localhost:3110/orchestra-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 245,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-orchestra-shard1",
+      "endpoint_url": "http://localhost:3111/orchestra-shard1/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 235,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-orchestra-shard2",
+      "endpoint_url": "http://localhost:3112/orchestra-shard2/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 252,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-orchestra-shard3",
+      "endpoint_url": "http://localhost:3113/orchestra-shard3/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 243,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-orchestra-shard4",
+      "endpoint_url": "http://localhost:3114/orchestra-shard4/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 259,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-orchestra-shard5",
+      "endpoint_url": "http://localhost:3115/orchestra-shard5/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 245,
+      "probe_error": null
+    },
+    {
+      "dataset": "orchestra",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/orchestra/shard6.ttl",
+      "port": 3116,
+      "container_name": "fuseki-orchestra-shard6",
+      "endpoint_url": "http://localhost:3116/orchestra-shard6/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 243,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

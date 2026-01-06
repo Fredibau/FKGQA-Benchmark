@@ -1,0 +1,57 @@
+{
+  "dataset": "singer",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/singer",
+  "port_base": 3100,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "singer",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/singer/shard_base.ttl",
+      "port": 3100,
+      "container_name": "fuseki-singer-shard0",
+      "endpoint_url": "http://localhost:3100/singer-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 253,
+      "probe_error": null
+    },
+    {
+      "dataset": "singer",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/singer/shard1.ttl",
+      "port": 3101,
+      "container_name": "fuseki-singer-shard1",
+      "endpoint_url": "http://localhost:3101/singer-shard1/sparql",
+      "running": true,
+      "triples": 15,
+      "latency_ms": 262,
+      "probe_error": null
+    },
+    {
+      "dataset": "singer",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/singer/shard2.ttl",
+      "port": 3102,
+      "container_name": "fuseki-singer-shard2",
+      "endpoint_url": "http://localhost:3102/singer-shard2/sparql",
+      "running": true,
+      "triples": 31,
+      "latency_ms": 259,
+      "probe_error": null
+    },
+    {
+      "dataset": "singer",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/singer/shard3.ttl",
+      "port": 3103,
+      "container_name": "fuseki-singer-shard3",
+      "endpoint_url": "http://localhost:3103/singer-shard3/sparql",
+      "running": true,
+      "triples": 58,
+      "latency_ms": 271,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

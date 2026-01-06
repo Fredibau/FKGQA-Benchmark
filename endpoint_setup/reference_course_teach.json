@@ -1,0 +1,60 @@
+{
+  "dataset": "course_teach",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/course_teach",
+  "port_base": 3100,
+  "removed_containers": [
+    "fuseki-course_teach-shard1",
+    "fuseki-course_teach-shard0"
+  ],
+  "endpoints": [
+    {
+      "dataset": "course_teach",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/course_teach/shard_base.ttl",
+      "port": 3100,
+      "container_name": "fuseki-course_teach-shard0",
+      "endpoint_url": "http://localhost:3100/course_teach-shard0/sparql",
+      "running": true,
+      "triples": 40,
+      "latency_ms": 279,
+      "probe_error": null
+    },
+    {
+      "dataset": "course_teach",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/course_teach/shard1.ttl",
+      "port": 3101,
+      "container_name": "fuseki-course_teach-shard1",
+      "endpoint_url": "http://localhost:3101/course_teach-shard1/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 244,
+      "probe_error": null
+    },
+    {
+      "dataset": "course_teach",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/course_teach/shard2.ttl",
+      "port": 3102,
+      "container_name": "fuseki-course_teach-shard2",
+      "endpoint_url": "http://localhost:3102/course_teach-shard2/sparql",
+      "running": true,
+      "triples": 36,
+      "latency_ms": 288,
+      "probe_error": null
+    },
+    {
+      "dataset": "course_teach",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/course_teach/shard3.ttl",
+      "port": 3103,
+      "container_name": "fuseki-course_teach-shard3",
+      "endpoint_url": "http://localhost:3103/course_teach-shard3/sparql",
+      "running": true,
+      "triples": 35,
+      "latency_ms": 286,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

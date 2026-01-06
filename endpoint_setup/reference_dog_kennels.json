@@ -1,0 +1,157 @@
+{
+  "dataset": "dog_kennels",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels",
+  "port_base": 3121,
+  "removed_containers": [
+    "fuseki-dog_kennels-shard2",
+    "fuseki-dog_kennels-shard1",
+    "fuseki-dog_kennels-shard0"
+  ],
+  "endpoints": [
+    {
+      "dataset": "dog_kennels",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard_base.ttl",
+      "port": 3121,
+      "container_name": "fuseki-dog_kennels-shard0",
+      "endpoint_url": "http://localhost:3121/dog_kennels-shard0/sparql",
+      "running": true,
+      "triples": 18,
+      "latency_ms": 263,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard1.ttl",
+      "port": 3122,
+      "container_name": "fuseki-dog_kennels-shard1",
+      "endpoint_url": "http://localhost:3122/dog_kennels-shard1/sparql",
+      "running": true,
+      "triples": 169,
+      "latency_ms": 324,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard2.ttl",
+      "port": 3123,
+      "container_name": "fuseki-dog_kennels-shard2",
+      "endpoint_url": "http://localhost:3123/dog_kennels-shard2/sparql",
+      "running": true,
+      "triples": 180,
+      "latency_ms": 282,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard3.ttl",
+      "port": 3124,
+      "container_name": "fuseki-dog_kennels-shard3",
+      "endpoint_url": "http://localhost:3124/dog_kennels-shard3/sparql",
+      "running": true,
+      "triples": 240,
+      "latency_ms": 317,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard4.ttl",
+      "port": 3125,
+      "container_name": "fuseki-dog_kennels-shard4",
+      "endpoint_url": "http://localhost:3125/dog_kennels-shard4/sparql",
+      "running": true,
+      "triples": 150,
+      "latency_ms": 270,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard5.ttl",
+      "port": 3126,
+      "container_name": "fuseki-dog_kennels-shard5",
+      "endpoint_url": "http://localhost:3126/dog_kennels-shard5/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 243,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard6.ttl",
+      "port": 3127,
+      "container_name": "fuseki-dog_kennels-shard6",
+      "endpoint_url": "http://localhost:3127/dog_kennels-shard6/sparql",
+      "running": true,
+      "triples": 15,
+      "latency_ms": 279,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 7,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard7.ttl",
+      "port": 3128,
+      "container_name": "fuseki-dog_kennels-shard7",
+      "endpoint_url": "http://localhost:3128/dog_kennels-shard7/sparql",
+      "running": true,
+      "triples": 13,
+      "latency_ms": 268,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 8,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard8.ttl",
+      "port": 3129,
+      "container_name": "fuseki-dog_kennels-shard8",
+      "endpoint_url": "http://localhost:3129/dog_kennels-shard8/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 251,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 9,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard9.ttl",
+      "port": 3130,
+      "container_name": "fuseki-dog_kennels-shard9",
+      "endpoint_url": "http://localhost:3130/dog_kennels-shard9/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 243,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 10,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard10.ttl",
+      "port": 3131,
+      "container_name": "fuseki-dog_kennels-shard10",
+      "endpoint_url": "http://localhost:3131/dog_kennels-shard10/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 240,
+      "probe_error": null
+    },
+    {
+      "dataset": "dog_kennels",
+      "shard": 11,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/dog_kennels/shard11.ttl",
+      "port": 3132,
+      "container_name": "fuseki-dog_kennels-shard11",
+      "endpoint_url": "http://localhost:3132/dog_kennels-shard11/sparql",
+      "running": true,
+      "triples": 4,
+      "latency_ms": 256,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

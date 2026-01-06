@@ -1,0 +1,101 @@
+{
+  "dataset": "battle_death",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death",
+  "port_base": 3100,
+  "removed_containers": [
+    "fuseki-battle_death-shard6",
+    "fuseki-battle_death-shard5",
+    "fuseki-battle_death-shard4",
+    "fuseki-battle_death-shard3",
+    "fuseki-battle_death-shard2",
+    "fuseki-battle_death-shard1",
+    "fuseki-battle_death-shard0"
+  ],
+  "endpoints": [
+    {
+      "dataset": "battle_death",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard_base.ttl",
+      "port": 3100,
+      "container_name": "fuseki-battle_death-shard0",
+      "endpoint_url": "http://localhost:3100/battle_death-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 230,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard1.ttl",
+      "port": 3101,
+      "container_name": "fuseki-battle_death-shard1",
+      "endpoint_url": "http://localhost:3101/battle_death-shard1/sparql",
+      "running": true,
+      "triples": 12,
+      "latency_ms": 243,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard2.ttl",
+      "port": 3102,
+      "container_name": "fuseki-battle_death-shard2",
+      "endpoint_url": "http://localhost:3102/battle_death-shard2/sparql",
+      "running": true,
+      "triples": 12,
+      "latency_ms": 235,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard3.ttl",
+      "port": 3103,
+      "container_name": "fuseki-battle_death-shard3",
+      "endpoint_url": "http://localhost:3103/battle_death-shard3/sparql",
+      "running": true,
+      "triples": 36,
+      "latency_ms": 281,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard4.ttl",
+      "port": 3104,
+      "container_name": "fuseki-battle_death-shard4",
+      "endpoint_url": "http://localhost:3104/battle_death-shard4/sparql",
+      "running": true,
+      "triples": 13,
+      "latency_ms": 288,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard5.ttl",
+      "port": 3105,
+      "container_name": "fuseki-battle_death-shard5",
+      "endpoint_url": "http://localhost:3105/battle_death-shard5/sparql",
+      "running": true,
+      "triples": 81,
+      "latency_ms": 277,
+      "probe_error": null
+    },
+    {
+      "dataset": "battle_death",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/battle_death/shard6.ttl",
+      "port": 3106,
+      "container_name": "fuseki-battle_death-shard6",
+      "endpoint_url": "http://localhost:3106/battle_death-shard6/sparql",
+      "running": true,
+      "triples": 56,
+      "latency_ms": 278,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

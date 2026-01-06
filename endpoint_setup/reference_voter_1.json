@@ -1,0 +1,81 @@
+{
+  "dataset": "voter_1",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "voter_1",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-voter_1-shard0",
+      "endpoint_url": "http://localhost:3110/voter_1-shard0/sparql",
+      "running": true,
+      "triples": 32,
+      "latency_ms": 274,
+      "probe_error": null
+    },
+    {
+      "dataset": "voter_1",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-voter_1-shard1",
+      "endpoint_url": "http://localhost:3111/voter_1-shard1/sparql",
+      "running": true,
+      "triples": 130,
+      "latency_ms": 288,
+      "probe_error": null
+    },
+    {
+      "dataset": "voter_1",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-voter_1-shard2",
+      "endpoint_url": "http://localhost:3112/voter_1-shard2/sparql",
+      "running": true,
+      "triples": 444,
+      "latency_ms": 311,
+      "probe_error": null
+    },
+    {
+      "dataset": "voter_1",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-voter_1-shard3",
+      "endpoint_url": "http://localhost:3113/voter_1-shard3/sparql",
+      "running": true,
+      "triples": 140,
+      "latency_ms": 271,
+      "probe_error": null
+    },
+    {
+      "dataset": "voter_1",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-voter_1-shard4",
+      "endpoint_url": "http://localhost:3114/voter_1-shard4/sparql",
+      "running": true,
+      "triples": 126,
+      "latency_ms": 268,
+      "probe_error": null
+    },
+    {
+      "dataset": "voter_1",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/voter_1/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-voter_1-shard5",
+      "endpoint_url": "http://localhost:3115/voter_1-shard5/sparql",
+      "running": true,
+      "triples": 112,
+      "latency_ms": 322,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

@@ -1,0 +1,22 @@
+{
+  "qwen3_8b": {
+    "runs_with_tokens": 1567,
+    "total_tokens": 21144903,
+    "avg_tokens_per_run": 13493.875558391832,
+    "median_tokens_per_run": 8288,
+    "min_tokens_per_run": 1550,
+    "max_tokens_per_run": 335299
+  },
+  "gpt_5_2_2025_12_11": {
+    "runs_with_tokens": 2354,
+    "total_tokens": 61429831,
+    "avg_tokens_per_run": 26095.935004248087,
+    "median_tokens_per_run": 20479.5,
+    "min_tokens_per_run": 2457,
+    "max_tokens_per_run": 172614
+  },
+  "overall": {
+    "runs_with_tokens": 3921,
+    "total_tokens": 82574734
+  }
+}

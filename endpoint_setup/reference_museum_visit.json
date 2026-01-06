@@ -1,0 +1,93 @@
+{
+  "dataset": "museum_visit",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "museum_visit",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-museum_visit-shard0",
+      "endpoint_url": "http://localhost:3110/museum_visit-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 272,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-museum_visit-shard1",
+      "endpoint_url": "http://localhost:3111/museum_visit-shard1/sparql",
+      "running": true,
+      "triples": 5,
+      "latency_ms": 267,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-museum_visit-shard2",
+      "endpoint_url": "http://localhost:3112/museum_visit-shard2/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 241,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-museum_visit-shard3",
+      "endpoint_url": "http://localhost:3113/museum_visit-shard3/sparql",
+      "running": true,
+      "triples": 41,
+      "latency_ms": 275,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-museum_visit-shard4",
+      "endpoint_url": "http://localhost:3114/museum_visit-shard4/sparql",
+      "running": true,
+      "triples": 50,
+      "latency_ms": 276,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-museum_visit-shard5",
+      "endpoint_url": "http://localhost:3115/museum_visit-shard5/sparql",
+      "running": true,
+      "triples": 11,
+      "latency_ms": 257,
+      "probe_error": null
+    },
+    {
+      "dataset": "museum_visit",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/museum_visit/shard6.ttl",
+      "port": 3116,
+      "container_name": "fuseki-museum_visit-shard6",
+      "endpoint_url": "http://localhost:3116/museum_visit-shard6/sparql",
+      "running": true,
+      "triples": 5,
+      "latency_ms": 250,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

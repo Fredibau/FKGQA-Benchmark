@@ -1,0 +1,69 @@
+{
+  "dataset": "real_estate_properties",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties",
+  "port_base": 3100,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "real_estate_properties",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties/shard_base.ttl",
+      "port": 3100,
+      "container_name": "fuseki-real_estate_properties-shard0",
+      "endpoint_url": "http://localhost:3100/real_estate_properties-shard0/sparql",
+      "running": true,
+      "triples": 111,
+      "latency_ms": 280,
+      "probe_error": null
+    },
+    {
+      "dataset": "real_estate_properties",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties/shard1.ttl",
+      "port": 3101,
+      "container_name": "fuseki-real_estate_properties-shard1",
+      "endpoint_url": "http://localhost:3101/real_estate_properties-shard1/sparql",
+      "running": true,
+      "triples": 89,
+      "latency_ms": 285,
+      "probe_error": null
+    },
+    {
+      "dataset": "real_estate_properties",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties/shard2.ttl",
+      "port": 3102,
+      "container_name": "fuseki-real_estate_properties-shard2",
+      "endpoint_url": "http://localhost:3102/real_estate_properties-shard2/sparql",
+      "running": true,
+      "triples": 17,
+      "latency_ms": 277,
+      "probe_error": null
+    },
+    {
+      "dataset": "real_estate_properties",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties/shard3.ttl",
+      "port": 3103,
+      "container_name": "fuseki-real_estate_properties-shard3",
+      "endpoint_url": "http://localhost:3103/real_estate_properties-shard3/sparql",
+      "running": true,
+      "triples": 70,
+      "latency_ms": 272,
+      "probe_error": null
+    },
+    {
+      "dataset": "real_estate_properties",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/real_estate_properties/shard4.ttl",
+      "port": 3104,
+      "container_name": "fuseki-real_estate_properties-shard4",
+      "endpoint_url": "http://localhost:3104/real_estate_properties-shard4/sparql",
+      "running": true,
+      "triples": 52,
+      "latency_ms": 271,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

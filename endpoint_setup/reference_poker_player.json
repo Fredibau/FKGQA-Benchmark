@@ -1,0 +1,69 @@
+{
+  "dataset": "poker_player",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player",
+  "port_base": 3100,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "poker_player",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player/shard_base.ttl",
+      "port": 3100,
+      "container_name": "fuseki-poker_player-shard0",
+      "endpoint_url": "http://localhost:3100/poker_player-shard0/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 246,
+      "probe_error": null
+    },
+    {
+      "dataset": "poker_player",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player/shard1.ttl",
+      "port": 3101,
+      "container_name": "fuseki-poker_player-shard1",
+      "endpoint_url": "http://localhost:3101/poker_player-shard1/sparql",
+      "running": true,
+      "triples": 7,
+      "latency_ms": 255,
+      "probe_error": null
+    },
+    {
+      "dataset": "poker_player",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player/shard2.ttl",
+      "port": 3102,
+      "container_name": "fuseki-poker_player-shard2",
+      "endpoint_url": "http://localhost:3102/poker_player-shard2/sparql",
+      "running": true,
+      "triples": 19,
+      "latency_ms": 258,
+      "probe_error": null
+    },
+    {
+      "dataset": "poker_player",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player/shard3.ttl",
+      "port": 3103,
+      "container_name": "fuseki-poker_player-shard3",
+      "endpoint_url": "http://localhost:3103/poker_player-shard3/sparql",
+      "running": true,
+      "triples": 56,
+      "latency_ms": 258,
+      "probe_error": null
+    },
+    {
+      "dataset": "poker_player",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/poker_player/shard4.ttl",
+      "port": 3104,
+      "container_name": "fuseki-poker_player-shard4",
+      "endpoint_url": "http://localhost:3104/poker_player-shard4/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 242,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

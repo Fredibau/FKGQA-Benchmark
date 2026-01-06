@@ -1,0 +1,96 @@
+{
+  "dataset": "concert_singer",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer",
+  "port_base": 3200,
+  "removed_containers": [
+    "fuseki-concert_singer-shard1",
+    "fuseki-concert_singer-shard0"
+  ],
+  "endpoints": [
+    {
+      "dataset": "concert_singer",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard_base.ttl",
+      "port": 3200,
+      "container_name": "fuseki-concert_singer-shard0",
+      "endpoint_url": "http://localhost:3200/concert_singer-shard0/sparql",
+      "running": true,
+      "triples": 45,
+      "latency_ms": 258,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard1.ttl",
+      "port": 3201,
+      "container_name": "fuseki-concert_singer-shard1",
+      "endpoint_url": "http://localhost:3201/concert_singer-shard1/sparql",
+      "running": true,
+      "triples": 14,
+      "latency_ms": 247,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard2.ttl",
+      "port": 3202,
+      "container_name": "fuseki-concert_singer-shard2",
+      "endpoint_url": "http://localhost:3202/concert_singer-shard2/sparql",
+      "running": true,
+      "triples": 58,
+      "latency_ms": 275,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard3.ttl",
+      "port": 3203,
+      "container_name": "fuseki-concert_singer-shard3",
+      "endpoint_url": "http://localhost:3203/concert_singer-shard3/sparql",
+      "running": true,
+      "triples": 16,
+      "latency_ms": 259,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard4.ttl",
+      "port": 3204,
+      "container_name": "fuseki-concert_singer-shard4",
+      "endpoint_url": "http://localhost:3204/concert_singer-shard4/sparql",
+      "running": true,
+      "triples": 27,
+      "latency_ms": 267,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard5.ttl",
+      "port": 3205,
+      "container_name": "fuseki-concert_singer-shard5",
+      "endpoint_url": "http://localhost:3205/concert_singer-shard5/sparql",
+      "running": true,
+      "triples": 6,
+      "latency_ms": 306,
+      "probe_error": null
+    },
+    {
+      "dataset": "concert_singer",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/concert_singer/shard6.ttl",
+      "port": 3206,
+      "container_name": "fuseki-concert_singer-shard6",
+      "endpoint_url": "http://localhost:3206/concert_singer-shard6/sparql",
+      "running": true,
+      "triples": 46,
+      "latency_ms": 296,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

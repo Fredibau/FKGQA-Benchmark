@@ -1,0 +1,105 @@
+{
+  "dataset": "employee_hire_evaluation",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-employee_hire_evaluation-shard0",
+      "endpoint_url": "http://localhost:3110/employee_hire_evaluation-shard0/sparql",
+      "running": true,
+      "triples": 12,
+      "latency_ms": 273,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-employee_hire_evaluation-shard1",
+      "endpoint_url": "http://localhost:3111/employee_hire_evaluation-shard1/sparql",
+      "running": true,
+      "triples": 4,
+      "latency_ms": 251,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-employee_hire_evaluation-shard2",
+      "endpoint_url": "http://localhost:3112/employee_hire_evaluation-shard2/sparql",
+      "running": true,
+      "triples": 42,
+      "latency_ms": 287,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-employee_hire_evaluation-shard3",
+      "endpoint_url": "http://localhost:3113/employee_hire_evaluation-shard3/sparql",
+      "running": true,
+      "triples": 8,
+      "latency_ms": 280,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-employee_hire_evaluation-shard4",
+      "endpoint_url": "http://localhost:3114/employee_hire_evaluation-shard4/sparql",
+      "running": true,
+      "triples": 26,
+      "latency_ms": 279,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-employee_hire_evaluation-shard5",
+      "endpoint_url": "http://localhost:3115/employee_hire_evaluation-shard5/sparql",
+      "running": true,
+      "triples": 26,
+      "latency_ms": 274,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard6.ttl",
+      "port": 3116,
+      "container_name": "fuseki-employee_hire_evaluation-shard6",
+      "endpoint_url": "http://localhost:3116/employee_hire_evaluation-shard6/sparql",
+      "running": true,
+      "triples": 52,
+      "latency_ms": 265,
+      "probe_error": null
+    },
+    {
+      "dataset": "employee_hire_evaluation",
+      "shard": 7,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/employee_hire_evaluation/shard7.ttl",
+      "port": 3117,
+      "container_name": "fuseki-employee_hire_evaluation-shard7",
+      "endpoint_url": "http://localhost:3117/employee_hire_evaluation-shard7/sparql",
+      "running": true,
+      "triples": 22,
+      "latency_ms": 271,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}

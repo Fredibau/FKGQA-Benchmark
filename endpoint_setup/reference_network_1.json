@@ -1,0 +1,93 @@
+{
+  "dataset": "network_1",
+  "shards_root": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1",
+  "port_base": 3110,
+  "removed_containers": [],
+  "endpoints": [
+    {
+      "dataset": "network_1",
+      "shard": 0,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard_base.ttl",
+      "port": 3110,
+      "container_name": "fuseki-network_1-shard0",
+      "endpoint_url": "http://localhost:3110/network_1-shard0/sparql",
+      "running": true,
+      "triples": 70,
+      "latency_ms": 275,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 1,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard1.ttl",
+      "port": 3111,
+      "container_name": "fuseki-network_1-shard1",
+      "endpoint_url": "http://localhost:3111/network_1-shard1/sparql",
+      "running": true,
+      "triples": 0,
+      "latency_ms": 232,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 2,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard2.ttl",
+      "port": 3112,
+      "container_name": "fuseki-network_1-shard2",
+      "endpoint_url": "http://localhost:3112/network_1-shard2/sparql",
+      "running": true,
+      "triples": 46,
+      "latency_ms": 265,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 3,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard3.ttl",
+      "port": 3113,
+      "container_name": "fuseki-network_1-shard3",
+      "endpoint_url": "http://localhost:3113/network_1-shard3/sparql",
+      "running": true,
+      "triples": 20,
+      "latency_ms": 290,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 4,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard4.ttl",
+      "port": 3114,
+      "container_name": "fuseki-network_1-shard4",
+      "endpoint_url": "http://localhost:3114/network_1-shard4/sparql",
+      "running": true,
+      "triples": 20,
+      "latency_ms": 250,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 5,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard5.ttl",
+      "port": 3115,
+      "container_name": "fuseki-network_1-shard5",
+      "endpoint_url": "http://localhost:3115/network_1-shard5/sparql",
+      "running": true,
+      "triples": 48,
+      "latency_ms": 290,
+      "probe_error": null
+    },
+    {
+      "dataset": "network_1",
+      "shard": 6,
+      "shard_file": "/home/frbauer/Spider/spider_analyses/federated_datasets/network_1/shard6.ttl",
+      "port": 3116,
+      "container_name": "fuseki-network_1-shard6",
+      "endpoint_url": "http://localhost:3116/network_1-shard6/sparql",
+      "running": true,
+      "triples": 10,
+      "latency_ms": 261,
+      "probe_error": null
+    }
+  ],
+  "success": true
+}
